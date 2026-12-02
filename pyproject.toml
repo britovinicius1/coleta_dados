@@ -1,16 +1,18 @@
 [project]
 name = "coleta-dados"
 version = "0.1.0"
-description = "Add your description here"
+description = "data etl and webscraping"
 readme = "README.md"
 authors = [
     { name = "Vinicius Brito", email = "brito.vini@Outlook.com" }
 ]
 requires-python = ">=3.12"
 dependencies = [
+    "beautifulsoup4>=4.15.0",
     "pandas>=3.1.1",
     "requests>=2.34.2",
     "sqlalchemy>=2.1.9",
+    "tqdm>=4.70.1",
 ]
 
 [project.scripts]

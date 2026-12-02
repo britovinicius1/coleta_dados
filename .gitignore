@@ -1,3 +1,16 @@
+# ambiente virtual
 .venv/
-.__pycache__/
+
+# cache do python
+__pycache__/
+*.pyc
+
+# segredos
 .env
+
+# jupyter
+.ipynb_checkpoints/
+
+# editor / sistema
+.vscode/
+Thumbs.db
